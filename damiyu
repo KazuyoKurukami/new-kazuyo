@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#050713">
+  <meta name="description" content="《大蜜鱼》2.1——大肥鱼对抗其他模型的像素 2D 纵版固定卷轴射击游戏：编队俯冲、捕捉光束、被俘救援、最多三机合体、360° 圆形弧光斩击、嘎啦嘛分裂首次俯冲全灭 +500、第 30 关后方高清小恶魔最终 Boss（60 血 / 10000 分）与残机 ×3000、硬核模式（三发散弹/可击破圆形轨迹弹/1 秒斩击 CD/更频繁俯冲）、成长型奖励关和动态背景特效；2.1 固定原生 360×640 点对点画面，并以 CSS×DPR 高分辨率渲染中文字体。">
+  <title>大蜜鱼 · 大肥鱼的太空复仇战</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <canvas id="ambient" aria-hidden="true"></canvas>
+  <main id="stage">
+    <div id="cabinet">
+      <canvas id="game" width="360" height="640" tabindex="0" aria-label="《大蜜鱼》游戏画面，使用方向键或 A D 移动，J 射击和确认，K 360 度圆形斩击，L 散弹，U 蜜糖风暴，I 护盾，O 吃饭，P 暂停，标题页 H 硬核模式"></canvas>
+    </div>
+  </main>
+
+  <div id="boot" role="status" aria-live="polite">
+    <div class="boot-card">
+      <div class="boot-kicker">GALAGA-LIKE · COMPLETE EDITION</div>
+      <div class="boot-logo">大蜜鱼</div>
+      <div class="boot-sub" id="boot-sub">正在为糖分战机装载素材…</div>
+      <div class="boot-bar"><i id="boot-fill"></i></div>
+      <div class="boot-text" id="boot-text">0 / 0</div>
+      <ul class="boot-error" id="boot-error" hidden></ul>
+    </div>
+  </div>
+
+  <aside id="debug-panel" aria-label="调参面板" hidden></aside>
+  <button id="debug-fab" type="button" hidden>调参面板</button>
+
+  <noscript>
+    <div class="noscript">本游戏需要启用 JavaScript 才能运行。</div>
+  </noscript>
+
+  <!-- 纯经典脚本，不使用 ES Module / fetch，因此可直接双击 index.html 通过 file:// 运行 -->
+  <script src="js/config.js"></script>
+  <script src="js/manifest.js"></script>
+  <script src="js/utils.js"></script>
+  <script src="js/pool.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/assets.js"></script>
+  <script src="js/input.js"></script>
+  <script src="js/game.js"></script>
+  <script src="js/ambient.js"></script>
+  <script src="js/debug.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
